@@ -21,8 +21,8 @@ WORKDIR /usr/share/nginx/html
 # Copy build artifacts from build stage
 COPY --from=build /app/dist/employee-management-app/browser .
 
-# Copy nginx configuration
-COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
+# Copy nginx configuration from build context
+COPY --from=build /app/docker/nginx.conf /etc/nginx/conf.d/default.conf
 
 EXPOSE 80
 
