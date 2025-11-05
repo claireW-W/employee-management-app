@@ -1,27 +1,105 @@
-# EmployeeManagementApp
+# Employee Management System
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.0.1.
+## 🧩 Project Overview
 
-## Development server
+A full-stack web application for managing employee information with CRUD operations. This project demonstrates the integration of Angular frontend with .NET backend API, containerized with Docker for easy deployment and scalability.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## ⚙️ Tech Stack
 
-## Code scaffolding
+**Frontend:**
+- Angular 18
+- Bootstrap 5
+- RxJS
+- TypeScript
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+**Backend:**
+- .NET 9.0
+- ASP.NET Core Web API
+- Entity Framework Core
+- Swagger/OpenAPI
 
-## Build
+**Database:**
+- Entity Framework InMemory Database
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+**DevOps:**
+- Docker & Docker Compose
+- Nginx
 
-## Running unit tests
+## 🔍 Key Features
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- **View employee list** - Display all employees in a responsive table with pagination support
+- **Create new employees** - Add employees with validation for required fields (name, email, phone, position)
+- **Edit existing employees** - Update employee information through a form-based interface
+- **Delete employees** - Remove employees from the system with confirmation
+- **RESTful API** - Complete REST API with Swagger documentation for API testing
 
-## Running end-to-end tests
+## 🧠 What I Learned
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+- Learned to implement a full-stack application architecture with clear separation between frontend and backend
+- Gained experience with Angular standalone components and reactive forms
+- Understood how to configure CORS policies for cross-origin requests between frontend and backend
+- Practiced containerization with Docker multi-stage builds for optimized image sizes
+- Learned to use Docker Compose for orchestrating multiple services with proper networking
 
-## Further help
+## 🎥 Demo
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+_Coming soon_
+
+## 🧪 How to Run Locally
+
+### Using Docker (Recommended)
+
+**Prerequisites:** Docker and Docker Compose must be installed.
+
+```bash
+docker-compose up --build
+```
+
+Or using the newer Docker Compose V2 command:
+```bash
+docker compose up --build
+```
+
+Access the application:
+- **Frontend**: http://localhost:4200
+- **Backend API**: http://localhost:5024
+- **Swagger UI**: http://localhost:5024
+
+To stop the services:
+```bash
+docker-compose down
+```
+
+### Development Mode (Without Docker)
+
+**Prerequisites:** 
+- .NET 9.0 SDK
+- Node.js 20+ and npm
+
+**Backend:**
+```bash
+cd backend
+dotnet restore
+dotnet run
+```
+
+The backend will start on http://localhost:5024
+
+**Frontend:**
+```bash
+npm install
+npm start
+```
+
+The frontend will start on http://localhost:4200 and automatically reload when you make changes.
+
+**Alternative - Use the test script:**
+```bash
+./test-local.sh
+```
+
+This script will start both backend and frontend automatically.
+
+## 📄 Documentation
+
+_Coming soon_
