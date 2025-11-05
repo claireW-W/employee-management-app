@@ -95,7 +95,7 @@ The frontend will start on http://localhost:4200 and automatically reload when y
 
 **Alternative - Use the test script:**
 ```bash
-./test-local.sh
+./scripts/test-local.sh
 ```
 
 This script will start both backend and frontend automatically.

@@ -22,7 +22,7 @@ WORKDIR /usr/share/nginx/html
 COPY --from=build /app/dist/employee-management-app/browser .
 
 # Copy nginx configuration
-COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
 
 EXPOSE 80
 
